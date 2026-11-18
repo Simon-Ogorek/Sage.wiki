@@ -3,7 +3,7 @@
 Doxygen comment styling should be used for header files
 
 Example of a good comment:
-
+```c
 /**
  * @brief Adds a element to the first empty element                   <- Effect
  * @param list The list the value is to be inserted into              <- Parameters
@@ -12,8 +12,8 @@ Example of a good comment:
  * if there are no empty places                                       <- Comments should not be excessively long
  * @note If you want to know the resulting index use List_Place.      <- Possible suggestion if applicable
  */
-
 Function_Status List_Throw(List *list, void *data);
+```
 
 Comments should be otherwise short and simple, brevity is appreciated if it does not sacrifice understanding
 
