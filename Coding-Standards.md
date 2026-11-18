@@ -22,6 +22,7 @@ Comments should be otherwise short and simple, brevity is appreciated if it does
 Files and folders should be named with snake_case.
 
 Folders and files should be created in the terms of organizing asset types (models, audio, textures, etc.) or structure types (Containers, Mathematical types, etc.) with individual types of implementations being within a {data_structure}/types/ directory. 
+
 For example: The model data structure is defined within the model folder as model/model.c with the obj implementation being made in model/types/obj.c
 
 # Code Letter Cases
